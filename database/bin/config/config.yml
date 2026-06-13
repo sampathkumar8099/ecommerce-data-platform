@@ -1,0 +1,62 @@
+project:
+  name: ecommerce-data-platform
+
+paths:
+  incoming: database/sample_data/incoming
+  processed: database/sample_data/processed
+  rejected: database/sample_data/rejected
+
+file_naming:
+  timestamp_format: "%Y%m%d_%H%M%S"
+
+data_generation:
+
+  categories:
+    start_id: 1
+    record_count: 10
+    file_prefix: categories
+
+  customers:
+    start_id: 1
+    record_count: 100
+    file_prefix: customers
+
+  warehouses:
+    start_id: 1
+    record_count: 3
+    file_prefix: warehouses
+
+  delivery_partners:
+    start_id: 1
+    record_count: 5
+    file_prefix: delivery_partners
+
+  products:
+    start_id: 1
+    record_count: 500
+    file_prefix: products
+
+  inventories:
+    start_id: 1
+    record_count: 1000
+    file_prefix: inventories
+
+  orders:
+    start_id: 1
+    record_count: 5000
+    file_prefix: orders
+
+  order_items:
+    start_id: 1
+    record_count: 10000
+    file_prefix: order_items
+
+  payments:
+    start_id: 1
+    record_count: 5000
+    file_prefix: payments
+
+  shipments:
+    start_id: 1
+    record_count: 5000
+    file_prefix: shipments

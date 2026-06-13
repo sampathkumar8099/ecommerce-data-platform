@@ -6,7 +6,12 @@ import random
 
 fake = Faker('en_IN')
 
-def generate_products(products_count: int, output_path: str):
+def generate_products(
+        start_id: int,
+        record_count: int,
+        file_prefix: str,
+        output_path: str
+):
     product_details = []
 
     current_time = datetime.now()
@@ -181,26 +186,33 @@ def generate_products(products_count: int, output_path: str):
         ]
     }
 }
-    count = 1
-    for key, value in CATEGORY_PRODUCTS.items():
-        for brand in value["brands"]:
-            for product in value["products"]:
-                if count > products_count:
-                    break
-                product_detail = {
-                        "product_id": count,
-                        "category_id":key,
-                        "product_name": product,
-                        "brand": brand,
-                        "price": round(random.uniform(100, 100000), 2),
-                        "created_date": fake.date_time_between(
-                start_date="-2y",
-                end_date="now"
-                        )
-                }
-                product_details.append(product_detail)
-                count += 1
+    product_id = start_id
+    end_id = start_id + record_count - 1
 
+    for key, value in CATEGORY_PRODUCTS.items():
+
+        for brand in value["brands"]:
+
+            for product in value["products"]:
+
+                if product_id > end_id:
+                    break
+
+                product_detail = {
+                    "product_id": product_id,
+                    "category_id": key,
+                    "product_name": product,
+                    "brand": brand,
+                    "price": round(random.uniform(100, 100000), 2),
+                    "created_date": fake.date_time_between(
+                        start_date="-2y",
+                        end_date="now"
+                    )
+                }
+
+                product_details.append(product_detail)
+
+                product_id += 1
 
     df = pd.DataFrame(product_details)
 
