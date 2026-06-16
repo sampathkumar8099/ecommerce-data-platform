@@ -12,13 +12,11 @@ def generate_products(
         file_prefix: str,
         output_path: str
 ):
-    product_details = []
-
-    current_time = datetime.now()
+    
     CATEGORY_PRODUCTS = {
     1: {
         "category_name": "Electronics",
-        "brands": ["Apple", "Samsung", "Sony", "LG", "Dell", "HP", "Asus", "Lenovo", "Bose", "Nintendo", "Canon", "Xiaomi"],
+        "brands": ["Apple", "Samsung", "Sony", "LG", "Dell"],
         "products": [
             "Smartphone", "Laptop", "Tablet", "Headphones", "Smart Watch", 
             "Desktop Computer", "Television", "Bluetooth Speaker", "Soundbar", "Gaming Console", 
@@ -35,7 +33,7 @@ def generate_products(
 
     2: {
         "category_name": "Fashion",
-        "brands": ["Nike", "Adidas", "Puma", "Zara", "H&M", "Levi's", "Gucci", "Uniqlo", "Calvin Klein", "Tommy Hilfiger"],
+        "brands": ["Nike", "Adidas", "Puma", "Zara", "H&M", "Levi's"],
         "products": [
             "T-Shirt", "Jeans", "Jacket", "Shoes", "Hoodie", 
             "Sweater", "Shorts", "Trousers", "Blazer", "Suit", 
@@ -44,15 +42,13 @@ def generate_products(
             "Boots", "Sandals", "Slippers", "Leather Belt", "Wallet", 
             "Handbag", "Backpack", "Sunglasses", "Baseball Cap", "Beanie", 
             "Scarf", "Gloves", "Tie", "Watch", "Jewelry Ring", 
-            "Necklace", "Bracelet", "Earrings", "Pyjamas", "Bathrobe", 
-            "Tracksuit", "Cardigan", "Vest", "Cargo Pants", "Overalls", 
-            "Windbreaker", "Trench Coat", "Ankle Boots", "Loafers", "Hat"
+            "Necklace", "Bracelet", "Earrings"
         ]
     },
 
     3: {
         "category_name": "Books",
-        "brands": ["Penguin", "HarperCollins", "Macmillan", "Simon & Schuster", "Hachette", "Oxford University Press", "Pearson"],
+        "brands": ["Penguin", "HarperCollins", "Macmillan"],
         "products": [
             "Novel", "Biography", "Science Book", "History Book", "Fantasy Novel", 
             "Sci-Fi Novel", "Mystery Thriller", "Romance Novel", "Historical Fiction", "Horror Book", 
@@ -186,33 +182,103 @@ def generate_products(
         ]
     }
 }
-    product_id = start_id
-    end_id = start_id + record_count - 1
+    product_details = []
 
-    for key, value in CATEGORY_PRODUCTS.items():
+    current_time = datetime.now()
 
-        for brand in value["brands"]:
+    # Create a master pool of all possible products
+    product_pool = []
 
-            for product in value["products"]:
+    for category_id, category_data in CATEGORY_PRODUCTS.items():
 
-                if product_id > end_id:
-                    break
+        for brand in category_data["brands"]:
 
-                product_detail = {
-                    "product_id": product_id,
-                    "category_id": key,
-                    "product_name": product,
+            for product_name in category_data["products"]:
+
+                product_pool.append({
+                    "category_id": category_id,
+                    "category_name": category_data["category_name"],
                     "brand": brand,
-                    "price": round(random.uniform(100, 100000), 2),
-                    "created_date": fake.date_time_between(
-                        start_date="-2y",
-                        end_date="now"
-                    )
-                }
+                    "product_name": product_name
+                })
 
-                product_details.append(product_detail)
+    # Shuffle the pool for randomness
+    random.shuffle(product_pool)
 
-                product_id += 1
+    product_id = start_id
+
+    # If record_count exceeds available combinations,
+    # allow reuse by randomly picking again
+    if record_count <= len(product_pool):
+
+        selected_products = random.sample(
+            product_pool,
+            record_count
+        )
+
+    else:
+
+        selected_products = []
+
+        while len(selected_products) < record_count:
+
+            selected_products.extend(product_pool)
+
+        random.shuffle(selected_products)
+
+        selected_products = selected_products[:record_count]
+
+    # Generate records
+    for item in selected_products:
+
+        category_id = item["category_id"]
+
+        # Category-specific pricing
+        if category_id == 1:      # Electronics
+            price = round(random.uniform(5000, 150000), 2)
+
+        elif category_id == 2:    # Fashion
+            price = round(random.uniform(300, 10000), 2)
+
+        elif category_id == 3:    # Books
+            price = round(random.uniform(100, 2000), 2)
+
+        elif category_id == 4:    # Sports
+            price = round(random.uniform(200, 25000), 2)
+
+        elif category_id == 5:    # Home
+            price = round(random.uniform(500, 50000), 2)
+
+        elif category_id == 6:    # Beauty
+            price = round(random.uniform(100, 5000), 2)
+
+        elif category_id == 7:    # Toys
+            price = round(random.uniform(200, 10000), 2)
+
+        elif category_id == 8:    # Automotive
+            price = round(random.uniform(500, 50000), 2)
+
+        elif category_id == 9:    # Groceries
+            price = round(random.uniform(20, 2000), 2)
+
+        else:                     # Health
+            price = round(random.uniform(100, 10000), 2)
+
+        product_detail = {
+            "product_id": product_id,
+            "category_id": item["category_id"],
+            "product_name": item["product_name"],
+            "brand": item["brand"],
+            "price": price,
+            "created_date": fake.date_time_between(
+                start_date="-2y",
+                end_date="now"
+            )
+        }
+
+        product_details.append(product_detail)
+
+        product_id += 1
 
     df = pd.DataFrame(product_details)
 
@@ -224,6 +290,6 @@ def generate_products(
 
     df.to_csv(file_path, index=False)
 
-    print(f"products file generated successfully: {file_path}")
+    print(f"Products file generated successfully: {file_path}")
 
     return file_path

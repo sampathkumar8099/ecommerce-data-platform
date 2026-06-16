@@ -81,10 +81,10 @@ def generate_order_items(
 
         quantity = random.randint(1, 10)
 
-        unit_price = df_products.loc[
+        unit_price = float(df_products.loc[
             df_products["product_id"] == product_id,
             "price"
-        ].iloc[0]
+        ].iloc[0])
 
         
 

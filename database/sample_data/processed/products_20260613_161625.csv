@@ -1,0 +1,501 @@
+product_id,category_id,product_name,brand,price,created_date
+1,3,Romance Novel,Penguin,305.21,2024-09-05 01:00:17
+2,8,Brake Rotors,Michelin,4668.22,2024-12-17 20:26:16
+3,4,Swimming Goggles,Reebok,3903.12,2026-04-21 10:29:43
+4,2,Sneakers,Levi's,7158.29,2024-07-14 10:00:26
+5,9,Salt,Unilever,1231.19,2025-03-02 11:06:57
+6,10,Dental Floss,Bayer,5816.4,2024-11-07 05:34:23
+7,10,Ear Wax Removal Drops,Bayer,4190.86,2024-08-06 09:44:18
+8,1,Graphics Card,LG,56413.58,2026-05-12 18:54:02
+9,6,Aftershave,Fenty Beauty,622.33,2025-03-30 11:52:33
+10,5,Laundry Basket,Instant Pot,36440.31,2025-04-13 10:05:43
+11,7,Toy Car,Hot Wheels,1504.63,2024-09-19 21:54:11
+12,4,Paddleboard,Speedo,878.17,2025-07-12 10:18:46
+13,10,Electric Toothbrush,Dettol,6840.27,2026-03-08 20:59:14
+14,9,Sugar,Nestle,1182.03,2025-05-04 14:55:56
+15,5,Coffee Table,KitchenAid,44237.78,2024-08-07 16:34:58
+16,8,Car Battery,Castrol,39630.57,2025-07-10 13:42:30
+17,8,Bike Rack Car,Michelin,8906.54,2024-11-05 02:42:46
+18,5,Bed Frame,KitchenAid,48566.2,2026-03-27 02:12:51
+19,10,Creatine Powder,Omron,5054.81,2024-06-17 01:39:02
+20,5,Frying Pan,Cuisinart,15525.74,2024-12-20 17:04:38
+21,5,Dehumidifier,Keurig,43413.7,2026-03-02 17:26:16
+22,9,Tomato Sauce,Kraft,1960.24,2025-07-01 17:57:51
+23,4,Tennis Racket,Under Armour,18405.46,2025-12-01 12:31:17
+24,6,Sunscreen,Sephora,4984.47,2025-04-29 08:28:39
+25,10,Calcium Supplements,Johnson & Johnson,1905.98,2024-06-23 12:51:03
+26,7,Water Gun,Hot Wheels,1832.38,2024-06-20 09:48:04
+27,7,Water Gun,Ravensburger,2457.02,2025-08-29 14:59:54
+28,5,Mattress,IKEA,40516.44,2025-12-20 04:28:38
+29,8,Car Air Freshener,Garmin,29227.18,2025-02-25 13:33:05
+30,8,Motorcycle Tires,3M,8139.39,2026-05-21 18:49:55
+31,1,Smart Doorbell,Sony,91107.5,2026-01-17 14:34:41
+32,8,Pressure Gauge,Castrol,25592.68,2025-10-08 08:29:40
+33,7,Frisbee,Ravensburger,6672.29,2025-12-21 12:36:18
+34,5,Trash Can,Instant Pot,43388.01,2025-02-28 10:06:29
+35,5,Food Processor,Philips,7059.38,2024-10-12 21:25:42
+36,8,Car Air Freshener,Bridgestone,38396.79,2025-06-27 10:27:34
+37,9,Potato Chips,Coca-Cola,38.86,2026-01-11 16:09:12
+38,7,Race Track Set,Nintendo,5224.27,2024-08-03 00:09:11
+39,4,Swim Cap,Reebok,8076.09,2024-10-29 15:48:05
+40,2,Beanie,Puma,2939.52,2024-12-29 12:05:54
+41,5,Bookshelf,Instant Pot,46538.41,2025-09-25 18:28:56
+42,7,Board Game,Ravensburger,7134.62,2025-03-22 06:36:52
+43,7,Yo Yo,Nerf,8628.69,2024-07-09 17:34:44
+44,6,Body Lotion,Maybelline,2457.42,2025-09-29 19:25:21
+45,7,Toy Kitchen Set,Fisher-Price,8487.64,2025-06-17 02:51:41
+46,5,Wardrobe,Cuisinart,29896.33,2026-04-02 06:19:30
+47,7,Nerf Blaster,LEGO,1645.25,2026-01-25 22:43:23
+48,3,Manga,HarperCollins,604.77,2025-11-09 02:41:47
+49,5,Ironing Board,Philips,10813.85,2024-12-28 15:10:09
+50,6,Face Powder,L'Oreal,3429.43,2025-07-28 04:12:54
+51,2,Blazer,Puma,1130.58,2026-05-22 18:54:17
+52,5,Bar Stool,Keurig,28998.5,2026-04-30 17:23:05
+53,2,Jewelry Ring,Adidas,9796.23,2026-03-14 16:35:29
+54,6,Aftershave,MAC,398.24,2025-04-10 18:35:44
+55,7,Toy Rocket,Nerf,8747.41,2024-08-12 17:45:53
+56,4,Tennis Racket,Wilson,17277.88,2024-08-25 21:24:00
+57,7,Remote Control Drone,Hasbro,6162.06,2025-11-16 04:56:06
+58,10,Contact Lens Solution,GNC,1683.31,2025-07-04 09:49:10
+59,5,Cutting Board,Tupperware,6945.5,2026-02-18 22:50:40
+60,9,Walnuts,General Mills,1098.41,2026-03-25 17:09:02
+61,6,Nail Polish Remover,Maybelline,4659.23,2025-11-23 08:41:12
+62,3,History Book,Macmillan,388.69,2024-12-11 22:43:23
+63,9,Ketchup,Coca-Cola,634.62,2025-06-22 00:55:21
+64,8,Bluetooth Car Adapter,Pioneer,23431.31,2026-01-20 08:17:41
+65,6,Hair Oil,Dove,568.03,2024-07-15 11:31:59
+66,5,Dining Table,Philips,22529.43,2025-05-03 02:14:44
+67,3,History Book,HarperCollins,167.16,2026-03-26 09:45:08
+68,6,Nail Polish,Sephora,227.71,2025-03-25 07:19:25
+69,4,Diving Mask,Decathlon,14508.31,2024-08-29 23:17:13
+70,5,Cutlery Set,Keurig,15228.29,2025-02-14 02:58:48
+71,9,Canned Tuna,Heinz,1357.0,2026-02-25 17:44:40
+72,1,FM Radio,Apple,108033.88,2025-08-11 07:43:59
+73,7,Barbie Doll,Hasbro,7104.99,2025-10-06 00:29:43
+74,6,Concealer,L'Oreal,4631.07,2024-08-29 21:37:52
+75,9,Mayonnaise,General Mills,1428.32,2026-05-09 19:08:15
+76,3,Romance Novel,HarperCollins,1869.91,2026-03-30 04:28:24
+77,5,Air Fryer,KitchenAid,16101.64,2025-12-21 10:48:18
+78,2,Socks,H&M,3025.63,2024-11-03 05:57:22
+79,9,Peanut Butter,Unilever,206.66,2025-09-27 22:43:00
+80,4,Weightlifting Belt,Speedo,12329.25,2026-02-21 19:04:15
+81,10,Toothpaste,GNC,183.31,2024-11-01 04:13:57
+82,6,Shampoo,Sephora,438.08,2025-09-14 12:37:00
+83,10,Wrist Splint,Johnson & Johnson,8729.02,2024-12-08 04:28:35
+84,3,Gardening Guide,HarperCollins,1506.82,2025-02-12 00:35:05
+85,5,Desk Lamp,Philips,12433.37,2025-05-13 21:37:31
+86,4,Snorkel,Reebok,9473.18,2024-10-22 08:27:18
+87,5,Vacuum Cleaner,Philips,8083.67,2026-01-22 08:41:39
+88,10,Toothpaste,Bayer,693.08,2025-06-01 05:06:21
+89,4,Tennis Balls,TaylorMade,3625.63,2025-03-31 08:39:31
+90,9,Black Coffee Powder,Unilever,1564.96,2025-04-03 01:13:45
+91,1,Smart Doorbell,Dell,40428.38,2024-12-19 14:09:58
+92,1,RAM Module,Samsung,125253.18,2024-06-23 06:04:14
+93,9,Orange Juice,Kellogg's,826.17,2024-09-30 21:31:30
+94,6,Face Mask,Clinique,4165.64,2025-06-13 09:29:13
+95,10,Toothpaste,Dettol,7433.48,2026-02-24 17:35:47
+96,10,Compression Socks,Nature Made,587.51,2025-04-13 18:30:03
+97,10,Multivitamin Tablets,Omron,2943.93,2026-01-23 17:17:49
+98,8,Wrench Set,Pioneer,36632.4,2025-07-29 14:05:51
+99,9,Eggs Pack,PepsiCo,361.09,2025-12-14 10:51:53
+100,6,Exfoliating Scrub,Clinique,2264.26,2025-04-08 12:18:40
+101,7,Nerf Blaster,Fisher-Price,8724.66,2026-01-31 14:57:09
+102,1,Smart Thermostat,LG,55531.55,2026-04-04 11:44:35
+103,6,Setting Spray,Clinique,4090.35,2025-09-22 13:35:39
+104,1,Capture Card,Dell,96839.63,2026-04-14 09:52:12
+105,5,Food Processor,Keurig,19051.01,2026-02-27 01:02:54
+106,9,Black Coffee Powder,Coca-Cola,893.62,2025-05-14 16:06:17
+107,1,Audio Interface,Samsung,13206.96,2025-06-13 16:34:05
+108,7,Race Track Set,Hasbro,4408.59,2025-04-23 21:46:30
+109,8,LED Light Bar,3M,8567.46,2025-01-26 15:56:55
+110,4,Tennis Balls,Speedo,8206.9,2025-07-16 18:04:11
+111,10,Pill Organizer,Bayer,2518.99,2025-05-24 03:35:35
+112,4,Trekking Poles,Reebok,15363.77,2024-12-27 00:36:51
+113,9,Cheddar Cheese,Kraft,724.15,2025-09-01 07:27:43
+114,10,Orthopedic Insoles,Omron,5924.03,2024-11-09 21:33:58
+115,6,Eyeliner,Estee Lauder,3776.34,2024-07-16 15:26:22
+116,7,Fidget Spinner,Fisher-Price,6698.99,2024-10-29 06:18:44
+117,10,Insect Repellent Spray,Omron,8511.21,2025-04-30 19:13:46
+118,10,Face Masks Medical,Bayer,1114.48,2024-07-01 13:27:46
+119,9,All Purpose Flour,PepsiCo,890.61,2026-06-01 23:42:46
+120,1,Smart Plug,Apple,114348.21,2025-03-30 04:42:53
+121,10,Probiotics,Nature Made,7757.16,2025-06-02 18:41:54
+122,6,Highlighter,L'Oreal,2111.21,2025-07-14 14:53:00
+123,10,Contact Lens Solution,Pfizer,6021.01,2026-05-09 16:05:08
+124,2,Scarf,Levi's,8274.07,2025-12-20 13:55:20
+125,9,Almonds,Kellogg's,1137.56,2024-06-22 07:32:24
+126,5,Dining Chair,IKEA,33836.34,2026-04-17 13:53:13
+127,10,Hand Sanitizer,Bayer,9471.61,2026-03-20 14:15:15
+128,8,Floor Mats,3M,5872.27,2025-04-21 13:01:31
+129,10,Antacid Tablets,Bayer,6676.23,2025-08-11 04:07:48
+130,7,Teddy Bear,Fisher-Price,8445.18,2025-04-15 12:54:56
+131,8,Radar Detector,Bridgestone,8213.84,2024-08-17 13:32:00
+132,8,Oil Filter,Bosch,6852.68,2025-02-19 19:00:21
+133,1,Wireless Charger,Apple,70140.34,2024-12-26 23:06:10
+134,4,Swim Cap,Wilson,15965.2,2025-04-12 21:43:28
+135,5,Bookshelf,IKEA,34003.67,2025-03-01 06:26:54
+136,10,Throat Lozenges,Dettol,7427.68,2026-05-23 06:27:56
+137,5,Robot Vacuum,Keurig,16383.3,2024-08-08 00:34:59
+138,7,Slime Kit,Fisher-Price,7968.37,2024-07-30 15:30:10
+139,8,LED Light Bar,Bridgestone,23272.09,2024-10-24 19:18:47
+140,9,Apple Juice,Kellogg's,1433.89,2024-09-12 16:05:24
+141,6,Shaving Cream,Sephora,4279.17,2024-10-12 08:24:12
+142,5,Cutting Board,Philips,13390.51,2025-01-04 17:14:08
+143,10,Dental Floss,Johnson & Johnson,2048.76,2026-02-01 23:32:22
+144,6,Perfume,Estee Lauder,1717.22,2024-07-06 07:49:20
+145,8,Wrench Set,Meguiar's,25619.91,2025-06-12 14:08:28
+146,8,Car Phone Mount,Meguiar's,32019.5,2025-09-09 22:45:48
+147,6,Makeup Brushes,L'Oreal,797.17,2025-12-08 22:24:26
+148,4,Rollerblades,Speedo,12747.77,2024-10-05 00:42:05
+149,6,Beauty Blender,Estee Lauder,3472.92,2024-11-25 07:05:31
+150,1,Earbuds,Apple,108937.7,2025-05-14 12:10:33
+151,9,Olive Oil,Heinz,94.93,2025-06-16 10:46:42
+152,10,Ear Wax Removal Drops,Dettol,8655.93,2025-10-10 14:27:51
+153,8,Car Stereo,Bridgestone,49836.36,2025-05-20 15:05:53
+154,5,Steam Mop,Philips,31816.84,2025-02-26 05:09:14
+155,8,Steering Wheel Cover,Bridgestone,11544.49,2024-06-25 09:31:37
+156,7,Card Game,Nerf,9538.67,2025-04-14 16:39:31
+157,5,Dining Table,Cuisinart,48997.84,2025-05-13 03:52:59
+158,10,Creatine Powder,Oral-B,2415.65,2026-05-07 03:09:55
+159,9,Ketchup,Kraft,1114.64,2025-05-02 08:58:06
+160,6,Hair Mask,Maybelline,3509.82,2025-03-07 00:30:15
+161,1,Computer Monitor,LG,143011.11,2024-09-24 05:07:06
+162,2,Jeans,Adidas,7677.26,2025-09-11 10:26:36
+163,9,Brown Rice,Kraft,1053.76,2025-04-11 14:19:38
+164,4,Surfboard,Reebok,9775.83,2025-03-17 03:18:30
+165,5,Sofa,Instant Pot,17885.66,2025-08-04 15:31:12
+166,6,Eye Cream,Sephora,1306.52,2025-02-12 08:02:34
+167,1,Graphic Tablet,LG,49020.22,2025-02-21 17:18:04
+168,7,Slime Kit,Hasbro,5036.94,2025-08-17 08:17:53
+169,9,Cashews,PepsiCo,458.49,2025-10-05 08:33:15
+170,7,Toy Airplane,Hot Wheels,8963.35,2024-12-09 01:55:59
+171,10,Massager Gun,Nature Made,8828.88,2025-08-31 01:42:53
+172,4,Sleeping Bag,Speedo,11620.59,2026-04-14 23:36:57
+173,9,Black Pepper,Kraft,67.7,2025-12-22 15:48:39
+174,2,Suit,Adidas,1048.7,2025-09-23 01:08:08
+175,9,Pasta Noodles,Kraft,239.11,2025-05-07 18:25:13
+176,1,FM Radio,Dell,145572.53,2026-04-15 19:33:39
+177,10,Allergy Relief Medicine,Nature Made,4704.26,2025-09-20 21:17:57
+178,8,Car Shampoo,Pioneer,12114.59,2024-12-01 21:03:58
+179,6,Body Butter,Maybelline,4830.96,2026-02-19 00:44:43
+180,10,Cough Syrup,Omron,7931.5,2025-12-27 21:10:10
+181,9,Butter,Kraft,1578.65,2025-12-29 07:06:06
+182,7,Toy Kitchen Set,Nintendo,2180.06,2025-09-17 01:44:07
+183,9,Soda Can,Kraft,1315.03,2024-08-21 11:36:09
+184,5,Toaster,Dyson,29678.24,2026-01-29 11:58:39
+185,3,Business Strategy Book,Macmillan,345.62,2026-03-21 19:28:13
+186,4,Snorkel,Spalding,5420.53,2025-04-11 22:29:46
+187,5,Juicer,KitchenAid,39160.92,2025-07-02 10:28:34
+188,4,Ping Pong Ball,Decathlon,15052.03,2024-08-08 11:54:25
+189,5,Blender,Dyson,6655.41,2025-07-17 14:24:39
+190,6,Nail Polish Remover,Nivea,2803.86,2025-11-27 04:54:57
+191,9,Almonds,Unilever,1253.87,2024-10-09 16:36:13
+192,3,Encyclopedia,Macmillan,910.18,2026-05-28 21:50:24
+193,8,Windshield Washer Fluid,3M,34833.45,2025-08-24 07:44:07
+194,5,Blender,Philips,10577.18,2025-11-16 05:36:33
+195,1,Webcam,Sony,57628.52,2026-06-09 06:42:41
+196,4,Stopwatch,Under Armour,17021.85,2024-11-07 15:30:04
+197,9,Gummy Candies,Heinz,197.33,2025-03-03 13:19:06
+198,10,Calcium Supplements,Dettol,2680.96,2024-11-05 23:30:04
+199,1,Fitness Tracker,Dell,44278.62,2024-08-23 08:29:01
+200,4,Badminton Racket,Wilson,2329.8,2025-07-11 15:41:36
+201,8,Scratch Remover,Castrol,15244.11,2024-06-20 01:15:26
+202,8,Wiper Blades,3M,47344.47,2025-12-18 18:27:22
+203,8,Motorcycle Tires,Meguiar's,20536.77,2025-08-31 17:27:51
+204,8,Subwoofer,Michelin,36706.61,2025-08-26 19:42:55
+205,1,Smart Thermostat,Dell,19488.79,2025-03-22 17:39:44
+206,5,Pillow,Cuisinart,31366.46,2026-01-10 06:24:18
+207,9,Black Pepper,Coca-Cola,938.15,2026-05-08 21:36:53
+208,1,Gaming Console,Dell,90075.37,2024-11-29 10:33:09
+209,9,Gummy Candies,Kellogg's,1308.96,2025-05-01 07:16:55
+210,4,Treadmill,Shimano,20064.24,2026-06-02 08:25:26
+211,10,Knee Brace,GNC,9149.26,2025-10-17 12:22:39
+212,6,Eyebrow Pencil,Clinique,1328.21,2025-07-20 14:31:38
+213,5,Floor Lamp,Instant Pot,9577.01,2024-09-11 16:00:04
+214,2,Underwear,H&M,5416.71,2025-10-04 11:33:14
+215,10,Multivitamin Tablets,Bayer,9873.22,2025-08-01 18:38:46
+216,7,Dollhouse,Nerf,1470.69,2025-09-05 13:37:29
+217,8,Steering Wheel Cover,Garmin,13066.3,2026-04-05 13:09:58
+218,1,Computer Case,Apple,89880.74,2024-09-29 01:49:48
+219,7,Watercolor Paint Set,Mattel,1487.17,2025-06-20 14:42:49
+220,10,Eye Drops,Omron,9583.09,2025-02-09 18:09:16
+221,10,Band Aids,Dettol,2761.19,2024-11-01 02:59:39
+222,10,Toothbrush,GNC,4591.48,2024-10-09 07:49:33
+223,10,Blood Pressure Monitor,Pfizer,8058.98,2024-09-05 11:52:27
+224,3,Crafts Hobby Book,HarperCollins,740.66,2024-12-02 22:11:53
+225,7,Teddy Bear,Hasbro,9200.36,2025-02-13 12:01:30
+226,4,Table Tennis Racket,Under Armour,19951.72,2025-10-18 09:21:53
+227,10,Eye Drops,GNC,5073.51,2026-02-12 07:02:17
+228,4,Hiking Boots,Speedo,748.16,2026-04-11 06:40:36
+229,3,Photography Book,Macmillan,263.53,2026-05-06 08:47:39
+230,7,Toy Rocket,LEGO,3583.7,2026-01-15 22:30:49
+231,4,Baseball Bat,Under Armour,3310.28,2024-11-18 21:26:15
+232,8,Car Cover,Bosch,8156.71,2025-05-08 16:15:03
+233,10,Face Masks Medical,Omron,5160.97,2025-08-15 02:11:38
+234,9,Bottled Water,Unilever,1045.57,2024-09-26 23:15:30
+235,7,Plush Toy,Hasbro,9157.59,2025-11-03 07:40:39
+236,9,Green Tea Bags,Nestle,1665.3,2025-04-11 14:57:26
+237,9,Green Tea Bags,Coca-Cola,806.89,2025-11-28 03:24:40
+238,4,Baseball Bat,TaylorMade,19765.1,2026-01-26 13:40:41
+239,8,FM Transmitter,3M,26867.73,2026-01-13 11:09:15
+240,10,Cough Syrup,Johnson & Johnson,8732.72,2025-06-12 18:00:51
+241,5,Dining Table,Keurig,18445.13,2024-06-13 11:06:06
+242,7,Marbles Set,Mattel,3158.5,2026-06-07 11:56:20
+243,9,Mayonnaise,Kraft,362.49,2024-06-16 20:02:12
+244,5,Frying Pan,Instant Pot,43671.59,2024-10-07 02:06:36
+245,8,Motorcycle Tires,Michelin,23479.03,2025-09-28 23:15:57
+246,5,Juicer,Tupperware,22885.07,2025-08-23 23:23:07
+247,4,Table Tennis Racket,Decathlon,9357.02,2024-12-25 10:13:27
+248,8,Car Tires,Meguiar's,44801.21,2025-01-30 19:01:43
+249,4,Skateboard,Speedo,2202.97,2025-12-12 22:17:17
+250,6,Makeup Brushes,Maybelline,2049.99,2025-04-01 00:24:38
+251,2,Watch,Levi's,1514.71,2025-09-12 00:34:20
+252,4,Water Bottle Sport,Reebok,24106.05,2026-06-12 01:27:08
+253,3,Psychology Book,Penguin,1624.33,2025-05-07 20:58:23
+254,2,Blouse,Nike,819.3,2024-08-11 18:39:09
+255,8,Headlight Bulbs,Castrol,37738.56,2026-01-27 07:49:48
+256,4,Dumbbells,Wilson,17377.36,2025-10-27 07:35:38
+257,4,Snorkel,Decathlon,532.56,2025-03-20 22:06:25
+258,5,Armchair,Instant Pot,39651.22,2026-02-21 13:02:44
+259,4,Running Shoes,TaylorMade,5921.88,2024-09-12 17:52:07
+260,7,Model Train,Hot Wheels,8949.8,2026-03-23 03:31:42
+261,8,Car Jack,Michelin,35822.89,2025-06-01 16:05:06
+262,10,Massager Gun,Johnson & Johnson,1015.31,2024-10-22 22:13:45
+263,6,Primer,Dove,2761.29,2024-07-20 10:01:38
+264,8,Brake Rotors,Bosch,20137.88,2025-07-16 13:40:20
+265,10,Antacid Tablets,Dettol,6286.1,2024-08-06 13:22:40
+266,4,Water Bottle Sport,Speedo,21530.68,2025-12-22 15:24:34
+267,8,Motorcycle Tires,Bridgestone,46969.99,2025-07-21 03:05:47
+268,7,Teddy Bear,Barbie,4394.51,2026-05-18 02:55:46
+269,10,Gauze Pads,Oral-B,877.55,2025-01-29 20:53:30
+270,8,Fuel Additive,Bridgestone,27934.06,2025-12-28 17:04:44
+271,5,Floor Lamp,Dyson,32927.36,2025-12-09 06:59:34
+272,4,Soccer Ball,TaylorMade,14603.29,2025-02-09 18:00:47
+273,5,Humidifier,Tupperware,11898.49,2025-03-26 02:50:56
+274,6,Hair Oil,MAC,1107.79,2025-08-01 15:43:03
+275,4,Trekking Poles,Shimano,23315.99,2025-09-08 07:27:08
+276,1,Projector,Samsung,92201.79,2024-11-28 15:40:04
+277,7,Toy Car,LEGO,1067.52,2025-11-22 06:38:33
+278,5,Water Filter Pitcher,Cuisinart,21564.57,2025-06-12 20:24:37
+279,7,Telescope Toy,LEGO,5886.83,2026-01-25 06:51:52
+280,6,Lip Balm,Maybelline,1888.94,2025-12-23 19:24:28
+281,7,Walkie Talkie Toy,Ravensburger,3588.8,2025-02-16 18:48:39
+282,10,Massager Gun,Pfizer,6299.38,2026-06-02 15:22:29
+283,4,Basketball,Reebok,10145.54,2024-07-23 09:44:49
+284,6,Beard Oil,L'Oreal,2659.82,2025-07-26 17:30:13
+285,6,Concealer,Fenty Beauty,322.54,2025-11-10 12:14:37
+286,8,Emergency Roadside Kit,Pioneer,47737.84,2025-11-25 16:38:20
+287,8,Wrench Set,Michelin,20887.3,2024-07-20 05:11:47
+288,4,Badminton Racket,TaylorMade,3022.5,2024-11-14 09:05:29
+289,6,Highlighter,Nivea,1568.6,2025-01-23 12:15:24
+290,7,Science Experiment Kit,Nintendo,442.18,2024-11-19 09:51:48
+291,2,T-Shirt,Nike,3077.52,2024-11-16 10:46:12
+292,4,Dartboard,Decathlon,13071.74,2025-04-04 23:30:37
+293,9,Maple Syrup,Unilever,152.48,2025-09-22 10:01:39
+294,4,Hiking Boots,Wilson,9176.93,2025-07-23 01:57:37
+295,8,Leather Cleaner Car,Pioneer,34205.4,2025-07-04 22:03:39
+296,9,Sugar,Heinz,242.33,2025-02-21 22:49:16
+297,9,Maple Syrup,General Mills,1296.77,2024-09-23 09:42:56
+298,3,Short Story Collection,Macmillan,1505.04,2024-08-23 02:16:17
+299,10,Eye Drops,Bayer,7766.2,2024-06-18 18:34:40
+300,7,Puzzle 1000 Pieces,Nintendo,5390.49,2025-08-21 13:21:12
+301,8,Wrench Set,3M,34971.08,2024-09-02 06:53:26
+302,4,Camping Backpack,Reebok,14415.34,2024-10-16 05:11:26
+303,1,E-Reader,Sony,123754.7,2026-03-24 11:28:46
+304,1,Wireless Charger,Samsung,96763.8,2026-06-01 12:48:27
+305,6,Cotton Pads,Nivea,3925.43,2025-01-10 17:49:20
+306,7,Toy Car,Nintendo,611.55,2025-04-11 06:21:51
+307,10,Pill Organizer,Pfizer,2762.21,2025-08-24 06:08:07
+308,4,Boxing Gloves,Under Armour,22355.13,2025-03-22 12:01:56
+309,7,Model Train,LEGO,3149.69,2026-03-27 08:43:10
+310,9,Sunflower Oil,General Mills,1123.92,2025-12-26 15:15:28
+311,6,Eyeshadow Palette,L'Oreal,4891.06,2025-03-24 18:15:54
+312,1,Gaming Console,LG,75657.38,2024-09-29 09:12:04
+313,6,Perfume,Sephora,2255.09,2025-03-15 09:53:46
+314,10,Dental Floss,Oral-B,5010.23,2025-05-14 09:44:06
+315,4,Table Tennis Racket,Shimano,18852.95,2026-04-02 12:07:49
+316,8,OBD2 Scanner,Garmin,26415.93,2025-11-29 00:13:33
+317,9,Potato Chips,Nestle,1473.71,2024-08-24 12:07:43
+318,6,Hair Mask,Nivea,3873.87,2026-04-21 12:19:30
+319,4,Fishing Reel,Reebok,7224.2,2025-12-03 06:59:02
+320,10,Pulse Oximeter,Omron,3828.26,2026-03-14 06:54:21
+321,8,Tire Inflator,Garmin,37772.54,2025-01-19 00:29:35
+322,5,Trash Can,Cuisinart,4408.51,2025-07-21 02:06:51
+323,5,Saucepan,Keurig,19255.75,2025-04-02 08:41:08
+324,4,Golf Club,Decathlon,3829.39,2026-02-14 08:38:57
+325,8,Car Battery,Bosch,25452.06,2025-11-29 05:59:02
+326,9,Pasta Noodles,Heinz,689.64,2025-04-23 08:14:06
+327,3,Cookbook,Macmillan,1305.38,2025-01-18 12:38:37
+328,10,Crutches,Dettol,4444.64,2025-02-08 22:36:51
+329,1,E-Reader,Apple,68934.22,2026-06-02 19:55:34
+330,8,Emergency Roadside Kit,Bosch,42714.67,2024-09-29 15:38:11
+331,10,Vitamin C Supplements,GNC,111.97,2024-12-22 03:51:29
+332,1,Microphone,LG,67145.98,2025-07-01 20:47:15
+333,9,Yogurt,General Mills,1590.86,2025-10-27 00:04:38
+334,6,Concealer,Clinique,4468.42,2025-04-04 17:46:59
+335,10,Ankle Support Sleeve,Pfizer,1931.25,2025-05-11 23:59:54
+336,2,Slippers,Adidas,4700.32,2026-02-16 10:19:39
+337,8,Cabin Filter,Castrol,12113.99,2025-03-25 16:16:43
+338,9,Maple Syrup,Nestle,1573.99,2026-03-19 10:16:51
+339,9,Whole Wheat Flour,General Mills,1347.25,2026-01-29 22:59:26
+340,5,Ironing Board,IKEA,17792.63,2024-08-29 16:36:35
+341,9,Whole Wheat Bread,Kraft,556.9,2025-07-03 19:17:15
+342,8,LED Light Bar,Meguiar's,7000.63,2026-03-01 22:03:54
+343,7,Puzzle 1000 Pieces,Ravensburger,403.15,2025-03-30 17:38:24
+344,5,Humidifier,Philips,40930.01,2026-01-12 14:42:02
+345,6,Hair Serum,Nivea,2042.09,2025-07-31 06:00:19
+346,6,Cologne,Maybelline,1182.04,2026-04-20 12:53:35
+347,7,Barbie Doll,Hot Wheels,5835.48,2025-03-11 01:44:29
+348,6,Body Lotion,Nivea,3634.82,2024-08-20 04:44:01
+349,9,Cheddar Cheese,Coca-Cola,394.21,2024-11-06 16:02:32
+350,9,Apple Juice,Heinz,1935.85,2024-08-11 23:46:51
+351,10,Thermometer,Oral-B,9348.33,2024-09-16 20:28:40
+352,5,Bedsheet,Dyson,36878.18,2026-04-24 22:49:28
+353,1,Television,Sony,96422.54,2024-06-29 20:58:05
+354,1,Smart Plug,Sony,51490.54,2026-04-23 04:04:06
+355,2,Beanie,Zara,9843.56,2024-10-29 12:37:12
+356,5,Area Rug,IKEA,42099.01,2025-05-13 16:46:21
+357,2,Sneakers,Adidas,2730.06,2026-01-15 07:39:27
+358,5,Bookshelf,Philips,47315.46,2025-02-11 04:26:59
+359,8,Car Organizer,Meguiar's,25521.51,2025-06-03 19:26:41
+360,10,Blood Glucose Meter,Nature Made,5662.28,2025-02-03 07:40:43
+361,8,Pressure Gauge,3M,14845.64,2026-03-18 15:52:13
+362,10,Throat Lozenges,Oral-B,2090.15,2024-08-26 07:06:28
+363,8,Bike Rack Car,Pioneer,2703.4,2026-06-04 16:20:22
+364,7,Coloring Book,Barbie,8672.77,2024-12-13 11:56:10
+365,9,Cheddar Cheese,Kellogg's,347.28,2025-06-28 19:46:20
+366,1,Motherboard,Sony,19365.93,2024-06-13 15:53:24
+367,2,Gloves,Puma,8790.91,2025-02-22 12:38:34
+368,6,Nail Polish,Maybelline,1512.62,2025-08-11 12:01:15
+369,5,Armchair,Philips,9139.57,2025-03-29 12:29:05
+370,6,Foundation,Nivea,1151.96,2025-03-31 21:46:47
+371,4,Tennis Racket,Spalding,15883.86,2026-06-02 06:30:34
+372,6,Lip Balm,MAC,3278.26,2025-10-12 06:46:42
+373,3,True Crime Book,HarperCollins,446.05,2024-06-18 14:39:45
+374,1,NAS Storage,LG,34640.08,2026-03-30 22:33:56
+375,7,Toy Airplane,Barbie,5754.57,2025-10-26 13:30:35
+376,5,Air Purifier,IKEA,9957.08,2025-02-18 15:05:30
+377,6,Hair Oil,L'Oreal,4489.85,2024-12-29 04:24:28
+378,2,Beanie,Adidas,6500.72,2026-01-25 02:02:57
+379,6,Blush,Nivea,3926.22,2025-03-23 21:49:17
+380,10,Wrist Splint,Nature Made,745.64,2026-01-23 06:19:47
+381,4,Punching Bag,Under Armour,11888.57,2025-07-27 08:15:07
+382,3,Comic Book,Macmillan,1627.38,2025-10-13 21:34:23
+383,10,Weight Scale,Johnson & Johnson,3946.41,2025-10-23 02:49:23
+384,1,Graphic Tablet,Sony,74545.89,2026-05-14 10:59:33
+385,7,Toy Guitar,Mattel,2746.79,2025-03-03 03:00:47
+386,9,Milk Carton,Coca-Cola,738.43,2025-02-05 05:42:43
+387,4,Tennis Racket,Shimano,5464.83,2024-11-01 22:59:29
+388,9,Eggs Pack,General Mills,1803.88,2025-08-10 15:29:38
+389,10,Pain Reliever Tablets,Nature Made,3135.51,2025-09-01 20:52:55
+390,4,Skis,Under Armour,2566.4,2026-02-09 09:39:40
+391,4,Golf Club,TaylorMade,18436.33,2024-09-15 15:23:41
+392,3,Horror Book,HarperCollins,1691.67,2024-09-05 11:03:06
+393,2,Trousers,Zara,708.46,2025-12-29 10:35:49
+394,4,Fishing Reel,Under Armour,13142.95,2025-08-21 01:58:25
+395,10,Medical Tape,Omron,7965.36,2026-03-20 23:00:33
+396,5,Cutting Board,Cuisinart,3243.36,2024-12-27 19:35:23
+397,8,Brake Pads,Bridgestone,46414.45,2025-10-17 14:54:27
+398,9,Maple Syrup,Coca-Cola,422.52,2025-03-04 05:55:32
+399,7,Fidget Spinner,Hasbro,8657.92,2026-01-01 16:35:50
+400,2,Shorts,H&M,9036.12,2024-12-12 05:49:35
+401,7,Kite,Hasbro,2371.3,2024-10-30 21:20:31
+402,8,Roof Rack,Pioneer,14426.04,2025-08-20 12:29:59
+403,4,Boxing Gloves,Decathlon,17705.78,2025-02-02 14:14:08
+404,2,Socks,Zara,5978.85,2024-08-19 04:58:29
+405,5,Air Fryer,Dyson,10618.4,2026-05-12 19:58:19
+406,1,Tablet,Samsung,10342.38,2026-02-07 22:18:13
+407,10,Wrist Splint,Bayer,2710.05,2026-02-26 03:10:52
+408,6,Face Mask,Estee Lauder,4850.03,2025-04-18 07:52:09
+409,4,Fishing Rod,Shimano,19340.43,2025-08-16 03:57:42
+410,4,Ping Pong Ball,Under Armour,5499.64,2026-04-23 16:08:35
+411,8,Car Wax,Bridgestone,5068.7,2025-01-14 21:45:43
+412,10,Antibacterial Soap,Johnson & Johnson,1813.08,2024-08-15 22:35:34
+413,10,Cough Syrup,Nature Made,2666.57,2024-12-25 19:44:38
+414,9,Cashews,Coca-Cola,735.34,2025-02-01 05:32:49
+415,6,Toner,Clinique,3462.05,2025-10-22 06:51:43
+416,2,Sweater,Zara,4552.37,2024-10-23 02:24:18
+417,6,Bronzer,L'Oreal,1295.5,2024-11-10 08:02:44
+418,4,Yoga Mat,Under Armour,13311.21,2025-12-28 06:42:17
+419,10,Alcohol Swabs,Bayer,3796.27,2025-07-12 16:35:32
+420,5,Electric Kettle,Dyson,6277.22,2025-10-29 18:46:29
+421,10,Multivitamin Tablets,Dettol,1393.3,2024-12-12 16:34:40
+422,8,Ice Scraper,Bosch,47863.03,2025-03-01 02:30:25
+423,6,Foundation,Fenty Beauty,2314.69,2025-08-04 20:00:23
+424,1,Power Bank,Dell,75127.21,2025-07-28 08:20:00
+425,10,Antibacterial Soap,GNC,2729.5,2024-06-13 18:17:03
+426,6,Aftershave,Clinique,660.47,2025-11-06 23:46:34
+427,7,Tool Toy Set,Nerf,5224.58,2025-10-13 04:23:39
+428,1,Headphones,Dell,35148.4,2026-01-01 01:10:03
+429,9,Chewing Gum,Nestle,868.46,2026-05-12 11:44:24
+430,2,Boots,Levi's,9794.25,2025-01-13 00:04:28
+431,3,Law Reference Book,Penguin,987.68,2025-12-30 01:21:36
+432,6,Hair Oil,Sephora,2474.88,2026-05-31 13:48:11
+433,8,Scratch Remover,Michelin,5583.42,2026-02-19 12:39:53
+434,9,Pretzels,Kellogg's,1970.8,2026-03-31 03:23:25
+435,5,Pillow,KitchenAid,48379.62,2024-10-02 15:35:55
+436,3,Political Science Book,Penguin,1277.17,2024-11-12 18:31:31
+437,10,Fish Oil Capsules,Omron,4333.69,2024-10-06 01:37:51
+438,8,Car Battery,Meguiar's,45153.16,2024-07-27 22:32:34
+439,7,Frisbee,Nerf,3257.35,2026-01-14 01:05:35
+440,10,Wrist Splint,Dettol,6383.56,2025-03-27 02:22:15
+441,10,Massager Gun,Bayer,1773.97,2025-05-09 03:30:53
+442,4,Swimming Goggles,Shimano,431.7,2025-12-31 00:59:01
+443,5,Bedsheet,Philips,20922.14,2025-12-25 23:40:28
+444,6,Beard Oil,Maybelline,4165.43,2025-07-26 07:38:41
+445,7,Action Figure,Fisher-Price,8559.75,2025-10-19 10:38:31
+446,6,Face Powder,Fenty Beauty,3439.9,2025-12-08 03:59:28
+447,4,Fishing Reel,TaylorMade,9650.24,2025-12-27 20:03:22
+448,6,Sunscreen,MAC,4470.71,2025-03-16 23:34:10
+449,7,Bubble Blower,Hasbro,6266.25,2025-05-09 13:32:03
+450,8,Subwoofer,3M,41923.39,2026-05-05 09:15:59
+451,4,Dartboard,Spalding,10537.3,2025-03-13 09:00:46
+452,5,Bar Stool,Instant Pot,28753.98,2025-04-05 20:02:47
+453,6,Moisturizer,MAC,3625.51,2025-07-06 14:35:05
+454,3,Yearbook,Macmillan,984.23,2025-09-26 07:28:14
+455,8,Subwoofer,Meguiar's,14116.11,2025-07-09 02:20:34
+456,9,Sugar,Unilever,1854.13,2025-06-01 00:17:41
+457,7,Teething Toy,LEGO,4416.88,2026-03-01 12:02:16
+458,6,Exfoliating Scrub,Estee Lauder,3866.66,2026-01-21 14:09:47
+459,1,HDMI Cable,Samsung,8146.84,2024-07-11 10:25:01
+460,3,Political Science Book,HarperCollins,890.51,2026-02-28 17:44:09
+461,9,Hot Sauce,Kraft,839.51,2025-07-04 14:42:06
+462,9,Sugar,General Mills,1824.33,2024-11-21 00:13:05
+463,3,Mystery Thriller,HarperCollins,1657.23,2025-09-29 07:33:45
+464,2,Hoodie,H&M,2749.98,2024-10-01 03:36:00
+465,8,Floor Mats,Michelin,46059.56,2025-04-24 12:29:54
+466,7,Telescope Toy,Barbie,2937.21,2026-05-08 09:52:26
+467,2,Slippers,Puma,9656.43,2024-08-01 21:46:17
+468,2,Scarf,Adidas,1255.87,2026-05-19 20:59:29
+469,8,Car Cover,Michelin,11138.85,2025-02-07 08:04:39
+470,1,Network Switch,Sony,121407.0,2024-11-21 06:16:39
+471,5,Food Processor,IKEA,19383.12,2025-12-02 22:55:59
+472,6,Body Butter,Estee Lauder,4924.44,2025-02-08 11:19:33
+473,1,Digital Camera,Apple,110897.92,2026-01-12 20:19:21
+474,10,Ankle Support Sleeve,Oral-B,354.54,2024-12-10 22:50:44
+475,1,Solid State Drive,Dell,128597.14,2025-01-06 02:05:17
+476,2,Jacket,H&M,3372.52,2025-05-15 10:18:49
+477,6,Eyeliner,MAC,3855.38,2025-05-12 15:24:14
+478,5,Desk Lamp,Instant Pot,49610.66,2024-12-24 08:14:36
+479,7,Yo Yo,Barbie,1273.84,2024-09-14 03:47:34
+480,1,Microphone,Sony,90164.53,2024-10-19 19:42:29
+481,8,Car Jack,Garmin,42549.3,2024-12-20 00:16:25
+482,9,Green Tea Bags,Heinz,475.92,2024-12-18 02:16:28
+483,4,Agility Ladders,Spalding,17127.57,2026-05-30 15:19:13
+484,3,Business Strategy Book,Penguin,1380.42,2025-02-28 21:14:11
+485,7,Toy Kitchen Set,Ravensburger,8027.83,2025-07-25 12:24:44
+486,2,Hoodie,Nike,5969.73,2025-01-20 17:41:46
+487,6,Hair Mask,Sephora,3898.81,2025-03-26 11:27:04
+488,3,Memoir,Macmillan,1184.88,2025-10-09 17:58:40
+489,10,Ice Pack Medical,GNC,5399.4,2026-04-29 20:21:00
+490,8,Brake Pads,Bosch,2360.87,2025-12-22 16:53:36
+491,10,Heating Pad,GNC,663.07,2025-08-07 10:41:30
+492,6,Body Mist,Sephora,1717.99,2024-07-17 04:00:22
+493,6,Lipstick,Dove,4448.84,2026-05-10 02:35:27
+494,3,Drama Play,Penguin,464.48,2025-11-23 14:35:17
+495,6,Face Powder,Nivea,878.09,2025-12-27 09:34:05
+496,9,Hot Sauce,General Mills,1519.61,2026-04-01 14:26:09
+497,6,Eyeshadow Palette,MAC,3307.48,2025-04-10 15:00:14
+498,8,Amplifier,Meguiar's,34126.86,2026-01-01 23:10:38
+499,7,Science Experiment Kit,Nerf,1814.65,2025-11-09 01:35:03
+500,10,Pill Organizer,GNC,6090.18,2024-08-12 13:16:15

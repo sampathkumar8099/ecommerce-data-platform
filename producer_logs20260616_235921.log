@@ -1,0 +1,4 @@
+2026-06-16 23:59:22 - INFO - package: mysql.connector.plugins
+2026-06-16 23:59:22 - INFO - plugin_name: caching_sha2_password
+2026-06-16 23:59:22 - INFO - AUTHENTICATION_PLUGIN_CLASS: MySQLCachingSHA2PasswordAuthPlugin
+2026-06-16 23:59:30 - INFO - Started publishing category -> category_topic

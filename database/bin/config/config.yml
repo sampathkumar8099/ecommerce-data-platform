@@ -1,3 +1,9 @@
+database:
+  host: localhost
+  port: 3306
+  database: ecommerce_src
+  user: root
+
 project:
   name: ecommerce-data-platform
 
@@ -5,6 +11,7 @@ paths:
   incoming: database/sample_data/incoming
   processed: database/sample_data/processed
   rejected: database/sample_data/rejected
+  validation_failed: database/sample_data/validation_failed
 
 file_naming:
   timestamp_format: "%Y%m%d_%H%M%S"
